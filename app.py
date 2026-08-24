@@ -91,6 +91,8 @@ def ensure_llama_binary():
         return found
 
     import platform, tarfile, zipfile
+import utils.transport
+import utils.session
     sysname, machine = platform.system(), platform.machine().lower()
     if sysname == "Darwin":
         asset = "macos-arm64" if machine in ("arm64", "aarch64") else "macos-x64"
